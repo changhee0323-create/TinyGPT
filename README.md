@@ -4,7 +4,7 @@
 
 ## v1 — char-level, 단일 작품 (최종 결과물)
 
-v2 시도가 환경 제약으로 무산되어, **이 v1 모델(`tinygpt_sherlock.pt`)이 최종 결과물입니다.**
+**이 v1 모델(`tinygpt_sherlock.pt`)이 최종 결과물입니다.**
 
 ### 데이터셋
 
@@ -139,3 +139,6 @@ python3 generate.py "Holmes"
 ```bash
 python3 generate.py "London" --max-new-tokens 200 --temperature 0.8
 ```
+
+
+<img width="1359" height="464" alt="image" src="https://github.com/user-attachments/assets/e5f31b2e-47d2-4a3d-a98f-efbc874ebcdf" />
